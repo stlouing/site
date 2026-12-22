@@ -1,0 +1,1 @@
+import{i as e}from"./filter.CbDTMGuS.js";const i="#map";function o(a="[data-filter-root]"){const t=document.querySelector(a);if(!t)return;e(a),window.location.hash===i&&(t.dataset.view="map"),t.querySelector("[data-map-split-toggle]")?.addEventListener("click",()=>{t.dataset.view=t.dataset.view==="map"?"list":"map"})}o();

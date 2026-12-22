@@ -1,0 +1,1 @@
+const u=5;function f(r){const t=r??0;return Array.from({length:5},(n,e)=>t>=e+1?"full":t>=e+.5?"half":"empty")}function o(r){return r===void 0?"Not yet rated":`Rating: ${r} out of 5`}export{u as R,f,o as r};
