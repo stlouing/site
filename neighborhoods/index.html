@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><title>Redirecting to the map</title><link rel="canonical" href="https://stlouing.com/map/"><script>(function(){const mapPath = "/map/";
+const list = "neighborhoods";
+
+      const { search } = window.location
+      if (search) {
+        window.location.replace(`${mapPath}${search}#${list}`)
+        document.write('<template>')
+      }
+    })();</script><meta http-equiv="refresh" content="0;url=/map/#neighborhoods"></head> <body> <a href="/map/#neighborhoods">Go to the map</a> </body></html>

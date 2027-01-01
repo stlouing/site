@@ -1,0 +1,1 @@
+import{a as o}from"./popup.DFl0gBe0.js";const s="bike-path",n="bike",r="--color-map-bike-path";function p(t){return`${t} ${t===1?"mile":"miles"}`}function b({name:t,section:a,kind:e,miles:i,url:l}){return o({title:t,link:l,linkLabel:"Official page",external:!0,chips:[{label:e},{label:p(i)}],swatchColor:`var(${r})`,icon:n,description:a})}export{s as B,r as a,b};
